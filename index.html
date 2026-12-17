@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Touch | Aluguer de Vestidos de Gala, Carteiras e Make Up — Maputo</title>
+    <meta name="description" content="Final Touch Brechó & Make Up em Maputo. Aluguer de vestidos de gala, carteiras e marcação de serviço de maquilhagem profissional. Av. Ahmed Sekou Touré, esquina com Olof Palme.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#inicio" class="brand" aria-label="Final Touch Brechó e Make Up - Página Inicial">
+                <div class="brand-logo-fallback">
+                    <span class="brand-name">FINAL TOUCH</span>
+                    <span class="brand-sub">BRECHÓ & MAKE UP — MAPUTO</span>
+                </div>
+            </a>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Alternar entre modo claro e escuro" title="Alternar tema">
+                    <span class="theme-icon" aria-hidden="true">Escuro</span>
+                </button>
+
+                <button id="cart-open-btn" class="cart-btn" aria-label="Abrir carrinho de pedidos">
+                    <span class="cart-label">Pedidos</span>
+                    <span id="cart-count" class="cart-count" aria-live="polite">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">
+                    <span class="hamburger"></span>
+                    <span class="sr-only">Abrir menu</span>
+                </button>
+            </div>
+        </div>
+
+        <nav id="primary-navigation" class="primary-nav" aria-label="Navegação Principal">
+            <div class="container">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#catalogo">Vestidos e Carteiras</a></li>
+                    <li><a href="#makeup">Make Up</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#politicas">Regras de Aluguer</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <span class="hero-tag">Av. Ahmed Sekou Touré, Esquina com Olof Palme | Maputo</span>
+                <h1>Vestidos de Gala, Carteiras e Make Up num só lugar</h1>
+                <p>Aluguer de vestidos elegantes para todas as ocasiões, carteiras selecionadas e serviço de maquilhagem profissional. Escolha o que precisa e envie o pedido já organizado para o nosso WhatsApp.</p>
+                <div class="hero-actions">
+                    <a href="#catalogo" class="btn btn-primary">Ver Vestidos e Carteiras</a>
+                    <a href="#makeup" class="btn btn-outline">Marcar Make Up</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vantagens -->
+        <section class="features">
+            <div class="container features-grid">
+                <article class="feature-item">
+                    <h3>Vestidos de Gala</h3>
+                    <p>Modelos disponíveis em várias cores e preços acessíveis para aluguer, ideais para eventos e ocasiões especiais.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Carteiras e Acessórios</h3>
+                    <p>Peças selecionadas para complementar o seu visual com elegância e sofisticação.</p>
+                </article>
+                <article class="feature-item">
+                    <h3>Make Up Profissional</h3>
+                    <p>Serviço de maquilhagem com marcação de data e hora, para realçar a sua beleza natural em eventos e casamentos.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Catálogo de Vestidos e Carteiras -->
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Catálogo de Aluguer e Carteiras</h2>
+                    <p>Clique nas imagens para ampliar os detalhes, escolha a opção/tamanho, adicione ao pedido e finalize diretamente para o WhatsApp.</p>
+                </div>
+
+                <div class="catalog-controls" role="region" aria-label="Filtros do catálogo">
+                    <div class="filter-group" role="group" aria-label="Filtrar por categoria">
+                        <button class="filter-btn active" data-category="all">Todos</button>
+                        <button class="filter-btn" data-category="vestidos">Vestidos de Gala</button>
+                        <button class="filter-btn" data-category="carteiras">Carteiras</button>
+                    </div>
+                </div>
+
+                <div id="product-grid" class="product-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- Secção dedicada Make Up com Marcação -->
+        <section id="makeup" class="makeup-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Serviço de Make Up Profissional</h2>
+                    <p>Selecione o serviço pretendido e faça a sua marcação com data, hora e local. O pedido chega organizado ao nosso WhatsApp.</p>
+                </div>
+
+                <div class="makeup-grid" id="makeup-grid"></div>
+
+                <div class="makeup-cta">
+                    <a href="https://www.instagram.com/finalll_touch" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ver Trabalhos no Instagram @finalll_touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section id="sobre" class="about-section">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h2>Sobre a Final Touch</h2>
+                    <p>A Final Touch — Brechó & Make Up nasceu da vontade de oferecer elegância e cuidado pessoal num só espaço. Disponibilizamos aluguer de vestidos de gala, carteiras selecionadas e serviços de maquilhagem profissional em Maputo.</p>
+                    <p>Estamos localizados na Avenida Ahmed Sekou Touré, esquina com Avenida Olof Palme (Bairro Central), e funcionamos das 7:30 às 19:00. O nosso objetivo é que cada cliente encontre o visual completo com praticidade e confiança.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Políticas -->
+        <section id="politicas" class="policies-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Regras de Aluguer e Funcionamento</h2>
+                    <p>Informação clara para um serviço seguro e transparente.</p>
+                </div>
+                <div class="policies-grid">
+                    <div class="policy-card">
+                        <h3>Aluguer de Vestidos</h3>
+                        <p>Os valores apresentados referem-se ao aluguer por ocasião. A disponibilidade deve ser confirmada via WhatsApp antes da reserva. Cada peça é entregue limpa e verificada previamente.</p>
+                    </div>
+                    <div class="policy-card">
+                        <h3>Marcação de Make Up</h3>
+                        <p>As marcações de maquilhagem são confirmadas via WhatsApp após submissão do formulário. Recomendamos agendar com antecedência mínima de 24 horas e indicar o local (no espaço ou ao domicílio/evento).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contacto e Localização</h2>
+                    <p>Estamos disponíveis para ajudar na sua escolha.</p>
+                </div>
+                <div class="contact-content">
+                    <p><strong>Endereço:</strong> Av. Ahmed Sekou Touré, esquina com Av. Olof Palme, Bairro Central, Maputo</p>
+                    <p><strong>Horário:</strong> Todos os dias das 7:30 às 19:00</p>
+                    <p><strong>Contacto / WhatsApp:</strong> +258 84 332 1333</p>
+                    <p><strong>Instagram Brechó:</strong> @brecho_final_touch</p>
+                    <p><strong>Instagram Make Up:</strong> @finalll_touch</p>
+                    <a href="https://wa.me/258843321333?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20da%20Final%20Touch." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Iniciar Conversa no WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Final Touch — Brechó & Make Up. Todos os direitos reservados.</p>
+            <p>Av. Ahmed Sekou Touré, Maputo | Aberto das 7:30 às 19:00</p>
+        </div>
+    </footer>
+
+    <!-- Painel Lateral do Carrinho / Pedidos -->
+    <div id="cart-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+        <div class="drawer-overlay" id="cart-overlay"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <h2 id="cart-title">Os Seus Pedidos</h2>
+                <button class="drawer-close" id="cart-close" aria-label="Fechar painel de pedidos">&times;</button>
+            </div>
+
+            <div id="cart-items" class="cart-items"></div>
+
+            <div id="cart-empty" class="cart-empty">
+                <p>O seu pedido está vazio.</p>
+                <button class="btn btn-primary" id="continue-shopping-empty">Ver Catálogo</button>
+            </div>
+
+            <div id="cart-footer" class="drawer-footer" hidden>
+                <div class="cart-total">
+                    <span>Total Estimado</span>
+                    <strong id="cart-total-value">0 MT</strong>
+                </div>
+                <p class="cart-policy-note">Ao finalizar, o pedido será organizado e enviado via WhatsApp para confirmação de disponibilidade e detalhes.</p>
+                <div class="cart-footer-actions">
+                    <button class="btn btn-outline" id="continue-shopping-btn">Continuar a Escolher</button>
+                    <button class="btn btn-primary" id="checkout-btn">Finalizar Pedido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Finalização / Dados do Cliente (Produtos e Aluguer) -->
+    <div id="checkout-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+        <div class="modal-overlay" id="checkout-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="checkout-close" aria-label="Fechar janela de finalização">&times;</button>
+            <h2 id="checkout-title">Confirmar Dados do Pedido</h2>
+
+            <div id="checkout-summary" class="order-summary"></div>
+
+            <form id="checkout-form" class="order-form">
+                <div class="form-group">
+                    <label for="client-name">Nome Completo *</label>
+                    <input type="text" id="client-name" name="name" required placeholder="O seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="client-phone">Telefone / WhatsApp *</label>
+                    <input type="tel" id="client-phone" name="phone" required placeholder="Ex: +258 84 000 0000">
+                </div>
+                <div class="form-group">
+                    <label for="client-date">Data do Evento / Levantamento (Opcional)</label>
+                    <input type="text" id="client-date" name="date" placeholder="Ex: 25 de Dezembro, pelas 16h">
+                </div>
+                <div class="form-group">
+                    <label for="client-notes">Observações (Opcional)</label>
+                    <textarea id="client-notes" name="notes" rows="2" placeholder="Ex: cor preferida, tipo de evento, etc."></textarea>
+                </div>
+
+                <div class="checkout-actions">
+                    <button type="button" class="btn btn-outline" id="back-to-cart-btn">Voltar ao Pedido</button>
+                    <button type="submit" class="btn btn-primary">Enviar Pedido via WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Marcação de Serviço de Make Up -->
+    <div id="booking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden>
+        <div class="modal-overlay" id="booking-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="booking-close" aria-label="Fechar janela de marcação">&times;</button>
+            <h2 id="booking-title">Marcação de Serviço de Make Up</h2>
+
+            <div id="booking-service-summary" class="order-summary"></div>
+
+            <form id="booking-form" class="order-form">
+                <div class="form-group">
+                    <label for="booking-name">Nome Completo *</label>
+                    <input type="text" id="booking-name" name="name" required placeholder="O seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="booking-phone">Telefone / WhatsApp *</label>
+                    <input type="tel" id="booking-phone" name="phone" required placeholder="Ex: +258 84 000 0000">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="booking-date">Data Pretendida *</label>
+                        <input type="date" id="booking-date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-time">Hora Pretendida *</label>
+                        <input type="time" id="booking-time" name="time" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="booking-location">Local do Serviço *</label>
+                    <select id="booking-location" name="location" required>
+                        <option value="">Selecionar local</option>
+                        <option value="No Espaço (Av. Ahmed Sekou Touré)">No Espaço (Av. Ahmed Sekou Touré)</option>
+                        <option value="No Local do Evento / Domicílio">No Local do Evento / Domicílio</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="booking-notes">Observações (Opcional)</label>
+                    <textarea id="booking-notes" name="notes" rows="2" placeholder="Ex: tipo de evento, estilo de maquilhagem pretendido, número de pessoas..."></textarea>
+                </div>
+
+                <div class="checkout-actions">
+                    <button type="button" class="btn btn-outline" id="booking-cancel-btn">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Confirmar Marcação via WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Zoom da Imagem (Lightbox) -->
+    <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+        <div class="lightbox-overlay" id="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Fechar visualização ampliada">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/258843321333?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp">
+        WhatsApp
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
